@@ -640,17 +640,17 @@ const bugSVG=i=>`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">$
 const HANGUL=[['ㄱ','기역','기린','🦒'],['ㄴ','니은','나비','🦋'],['ㄷ','디귿','다람쥐','🐿️'],['ㄹ','리을','라면','🍜'],['ㅁ','미음','무당벌레','🐞'],['ㅂ','비읍','바나나','🍌'],['ㅅ','시옷','사과','🍎'],['ㅇ','이응','오리','🦆'],['ㅈ','지읒','자동차','🚗'],['ㅊ','치읓','치즈','🧀'],['ㅋ','키읔','코끼리','🐘'],['ㅌ','티읕','토끼','🐰'],['ㅍ','피읖','포도','🍇'],['ㅎ','히읗','하마','🦛'],
 ['ㅏ','아','아이스크림','🍦'],['ㅑ','야','야구','⚾'],['ㅓ','어','어묵','🍢'],['ㅕ','여','여우','🦊'],['ㅗ','오','오이','🥒'],['ㅛ','요','요요','🪀'],['ㅜ','우','우유','🥛'],['ㅠ','유','유령','👻'],['ㅡ','으','음악','🎵'],['ㅣ','이','이빨','🦷']];
 const ABC=[['A','Apple','🍎'],['B','Bee','🐝'],['C','Cat','🐱'],['D','Dog','🐶'],['E','Egg','🥚'],['F','Fish','🐟'],['G','Grapes','🍇'],['H','Hat','🎩'],['I','Ice cream','🍦'],['J','Juice','🧃'],['K','Kite','🪁'],['L','Lion','🦁'],['M','Monkey','🐒'],['N','Nose','👃'],['O','Orange','🍊'],['P','Pig','🐷'],['Q','Queen','👑'],['R','Rabbit','🐰'],['S','Sun','☀️'],['T','Tiger','🐯'],['U','Umbrella','☂️'],['V','Violin','🎻'],['W','Whale','🐳'],['X','Fox','🦊'],['Y','Yo-yo','🪀'],['Z','Zebra','🦓']];
-const HW={'ㄱ':[['기린','🦒'],['고래','🐳'],['거북이','🐢'],['가방','🎒']],'ㄴ':[['나비','🦋'],['나무','🌳'],['노래','🎵'],['눈사람','⛄']],'ㄷ':[['다람쥐','🐿️'],['당근','🥕'],['도토리','🌰'],['돼지','🐷']],'ㄹ':[['라면','🍜'],['로봇','🤖'],['리본','🎀'],['레몬','🍋']],
- 'ㅁ':[['무당벌레','🐞'],['물고기','🐟'],['모자','🧢'],['말','🐴']],'ㅂ':[['바나나','🍌'],['버스','🚌'],['배','🍐'],['별','⭐']],'ㅅ':[['사과','🍎'],['사자','🦁'],['수박','🍉'],['시계','⏰']],'ㅇ':[['오리','🦆'],['우산','☂️'],['원숭이','🐒'],['아기','👶']],
- 'ㅈ':[['자동차','🚗'],['자전거','🚲'],['쥐','🐭'],['지구','🌍']],'ㅊ':[['치즈','🧀'],['책','📕'],['초콜릿','🍫'],['칫솔','🪥']],'ㅋ':[['코끼리','🐘'],['케이크','🎂'],['컵','🥤'],['코알라','🐨']],'ㅌ':[['토끼','🐰'],['토마토','🍅'],['택시','🚕'],['트럭','🚚']],
- 'ㅍ':[['포도','🍇'],['피자','🍕'],['펭귄','🐧'],['풍선','🎈']],'ㅎ':[['하마','🦛'],['호랑이','🐯'],['해','☀️'],['하트','❤️']],
- 'ㅏ':[['아이스크림','🍦'],['아기','👶'],['아빠','👨']],'ㅑ':[['야구','⚾'],['야옹','🐱']],'ㅓ':[['어묵','🍢'],['엄마','👩']],'ㅕ':[['여우','🦊'],['여름','🏖️']],'ㅗ':[['오이','🥒'],['오리','🦆']],
- 'ㅛ':[['요요','🪀'],['요리','🍳']],'ㅜ':[['우유','🥛'],['우산','☂️']],'ㅠ':[['유령','👻'],['유리컵','🥛']],'ㅡ':[['음악','🎵'],['은행','🏦']],'ㅣ':[['이빨','🦷'],['이불','🛏️']]};
-const AW={A:[['Apple','🍎'],['Ant','🐜'],['Airplane','✈️']],B:[['Bee','🐝'],['Ball','⚽'],['Banana','🍌']],C:[['Cat','🐱'],['Car','🚗'],['Cake','🍰']],D:[['Dog','🐶'],['Duck','🦆'],['Donut','🍩']],E:[['Egg','🥚'],['Elephant','🐘'],['Ear','👂']],
- F:[['Fish','🐟'],['Frog','🐸'],['Flower','🌸']],G:[['Grapes','🍇'],['Gift','🎁'],['Goat','🐐']],H:[['Hat','🎩'],['Horse','🐴'],['House','🏠']],I:[['Ice cream','🍦'],['Ink','🖋️'],['Island','🏝️']],J:[['Juice','🧃'],['Jeep','🚙'],['Jam','🍯']],
- K:[['Kite','🪁'],['Key','🔑'],['Koala','🐨']],L:[['Lion','🦁'],['Leaf','🍃'],['Lemon','🍋']],M:[['Monkey','🐒'],['Moon','🌙'],['Milk','🥛']],N:[['Nose','👃'],['Nut','🥜'],['Notebook','📓']],O:[['Orange','🍊'],['Owl','🦉'],['Octopus','🐙']],
- P:[['Pig','🐷'],['Panda','🐼'],['Pizza','🍕']],Q:[['Queen','👑'],['Question','❓']],R:[['Rabbit','🐰'],['Rainbow','🌈'],['Robot','🤖']],S:[['Sun','☀️'],['Star','⭐'],['Snake','🐍']],T:[['Tiger','🐯'],['Tree','🌳'],['Train','🚂']],
- U:[['Umbrella','☂️'],['Unicorn','🦄'],['Up','⬆️']],V:[['Violin','🎻'],['Van','🚐'],['Volcano','🌋']],W:[['Whale','🐳'],['Watch','⌚'],['Water','💧']],X:[['Fox','🦊'],['Box','📦'],['Six','6️⃣']],Y:[['Yo-yo','🪀'],['Yellow','💛'],['Yacht','⛵']],Z:[['Zebra','🦓'],['Zero','0️⃣'],['Zoo','🦁']]};
+const HW={'ㄱ':[['기린','🦒'],['고래','🐳'],['거북이','🐢'],['가방','🎒'],['고양이','🐱'],['감자','🥔'],['기차','🚂'],['고구마','🍠']],'ㄴ':[['나비','🦋'],['나무','🌳'],['노래','🎵'],['눈사람','⛄'],['냄비','🍲'],['낙타','🐫'],['너구리','🦝'],['노트','📒']],'ㄷ':[['다람쥐','🐿️'],['당근','🥕'],['도토리','🌰'],['돼지','🐷'],['달','🌙'],['도넛','🍩'],['독수리','🦅'],['돌고래','🐬']],'ㄹ':[['라면','🍜'],['로봇','🤖'],['리본','🎀'],['레몬','🍋'],['라디오','📻'],['로켓','🚀'],['라켓','🏸'],['라마','🦙']],
+ 'ㅁ':[['무당벌레','🐞'],['물고기','🐟'],['모자','🧢'],['말','🐴'],['문','🚪'],['마이크','🎤'],['망고','🥭'],['무지개','🌈']],'ㅂ':[['바나나','🍌'],['버스','🚌'],['배','🍐'],['별','⭐'],['바다','🌊'],['빵','🍞'],['비행기','✈️'],['벌','🐝']],'ㅅ':[['사과','🍎'],['사자','🦁'],['수박','🍉'],['시계','⏰'],['소','🐮'],['사탕','🍬'],['새','🐦'],['신발','👟']],'ㅇ':[['오리','🦆'],['우산','☂️'],['원숭이','🐒'],['아기','👶'],['양','🐑'],['오렌지','🍊'],['의자','🪑'],['연필','✏️']],
+ 'ㅈ':[['자동차','🚗'],['자전거','🚲'],['쥐','🐭'],['지구','🌍'],['주스','🧃'],['장갑','🧤'],['종','🔔'],['지렁이','🪱']],'ㅊ':[['치즈','🧀'],['책','📕'],['초콜릿','🍫'],['칫솔','🪥'],['치킨','🍗'],['체리','🍒'],['축구공','⚽'],['침대','🛏️']],'ㅋ':[['코끼리','🐘'],['케이크','🎂'],['컵','🥤'],['코알라','🐨'],['쿠키','🍪'],['키위','🥝'],['카메라','📷'],['캥거루','🦘']],'ㅌ':[['토끼','🐰'],['토마토','🍅'],['택시','🚕'],['트럭','🚚'],['텐트','⛺'],['튤립','🌷'],['트럼펫','🎺'],['트랙터','🚜']],
+ 'ㅍ':[['포도','🍇'],['피자','🍕'],['펭귄','🐧'],['풍선','🎈'],['판다','🐼'],['피아노','🎹'],['파인애플','🍍'],['팝콘','🍿']],'ㅎ':[['하마','🦛'],['호랑이','🐯'],['해','☀️'],['하트','❤️'],['햄버거','🍔'],['호박','🎃'],['해바라기','🌻'],['헬리콥터','🚁']],
+ 'ㅏ':[['아이스크림','🍦'],['아기','👶'],['아빠','👨'],['아보카도','🥑'],['악어','🐊'],['안경','👓']],'ㅑ':[['야구','⚾'],['야옹','🐱'],['야자수','🌴'],['양말','🧦'],['약','💊'],['양','🐑']],'ㅓ':[['어묵','🍢'],['엄마','👩'],['얼음','🧊'],['엄지','👍'],['언덕','⛰️'],['어린이','🧒']],'ㅕ':[['여우','🦊'],['여름','🏖️'],['연필','✏️'],['열쇠','🔑'],['연','🪁'],['여자아이','👧']],'ㅗ':[['오이','🥒'],['오리','🦆'],['오렌지','🍊'],['오징어','🦑'],['옷','👕'],['오토바이','🏍️']],
+ 'ㅛ':[['요요','🪀'],['요리','🍳'],['요트','⛵'],['요정','🧚'],['요가','🧘']],'ㅜ':[['우유','🥛'],['우산','☂️'],['우주','🌌'],['우체통','📮'],['운동화','👟']],'ㅠ':[['유령','👻'],['유리컵','🥛'],['유니콘','🦄'],['유치원','🏫']],'ㅡ':[['음악','🎵'],['은행','🏦'],['은하수','🌌'],['음료수','🥤']],'ㅣ':[['이빨','🦷'],['이불','🛏️'],['인형','🧸'],['잎','🍃'],['입','👄']]};
+const AW={A:[['Apple','🍎'],['Ant','🐜'],['Airplane','✈️'],['Alligator','🐊'],['Avocado','🥑'],['Arrow','🏹']],B:[['Bee','🐝'],['Ball','⚽'],['Banana','🍌'],['Bear','🐻'],['Bus','🚌'],['Bird','🐦']],C:[['Cat','🐱'],['Car','🚗'],['Cake','🍰'],['Cow','🐮'],['Carrot','🥕'],['Cookie','🍪']],D:[['Dog','🐶'],['Duck','🦆'],['Donut','🍩'],['Dinosaur','🦕'],['Door','🚪'],['Drum','🥁']],E:[['Egg','🥚'],['Elephant','🐘'],['Ear','👂'],['Eye','👁️'],['Earth','🌍'],['Eagle','🦅']],
+ F:[['Fish','🐟'],['Frog','🐸'],['Flower','🌸'],['Fire','🔥'],['Fork','🍴'],['Foot','🦶']],G:[['Grapes','🍇'],['Gift','🎁'],['Goat','🐐'],['Giraffe','🦒'],['Guitar','🎸'],['Ghost','👻']],H:[['Hat','🎩'],['Horse','🐴'],['House','🏠'],['Heart','❤️'],['Hamburger','🍔'],['Hen','🐔']],I:[['Ice cream','🍦'],['Ink','🖋️'],['Island','🏝️'],['Insect','🐛'],['Ice','🧊'],['Idea','💡']],J:[['Juice','🧃'],['Jeep','🚙'],['Jam','🍯'],['Jellyfish','🪼'],['Jacket','🧥'],['Jar','🫙']],
+ K:[['Kite','🪁'],['Key','🔑'],['Koala','🐨'],['Kangaroo','🦘'],['King','🤴'],['Kiwi','🥝']],L:[['Lion','🦁'],['Leaf','🍃'],['Lemon','🍋'],['Ladybug','🐞'],['Leg','🦵'],['Lollipop','🍭']],M:[['Monkey','🐒'],['Moon','🌙'],['Milk','🥛'],['Mouse','🐭'],['Mushroom','🍄'],['Mango','🥭']],N:[['Nose','👃'],['Nut','🥜'],['Notebook','📓'],['Nest','🪺'],['Needle','🪡'],['Nine','9️⃣']],O:[['Orange','🍊'],['Owl','🦉'],['Octopus','🐙'],['Onion','🧅'],['Ox','🐂'],['Otter','🦦']],
+ P:[['Pig','🐷'],['Panda','🐼'],['Pizza','🍕'],['Pear','🍐'],['Penguin','🐧'],['Popcorn','🍿']],Q:[['Queen','👑'],['Question','❓'],['Quiet','🤫'],['Quack','🦆']],R:[['Rabbit','🐰'],['Rainbow','🌈'],['Robot','🤖'],['Rocket','🚀'],['Ring','💍'],['Rose','🌹']],S:[['Sun','☀️'],['Star','⭐'],['Snake','🐍'],['Sock','🧦'],['Sheep','🐑'],['Strawberry','🍓']],T:[['Tiger','🐯'],['Tree','🌳'],['Train','🚂'],['Turtle','🐢'],['Tomato','🍅'],['Teddy bear','🧸']],
+ U:[['Umbrella','☂️'],['Unicorn','🦄'],['Up','⬆️'],['UFO','🛸'],['Upside down','🙃']],V:[['Violin','🎻'],['Van','🚐'],['Volcano','🌋'],['Vegetables','🥦'],['Vase','🏺'],['Vest','🦺']],W:[['Whale','🐳'],['Watch','⌚'],['Water','💧'],['Watermelon','🍉'],['Wolf','🐺'],['Window','🪟']],X:[['Fox','🦊'],['Box','📦'],['Six','6️⃣'],['X-ray','🩻'],['Ox','🐂'],['Taxi','🚕']],Y:[['Yo-yo','🪀'],['Yellow','💛'],['Yacht','⛵'],['Yarn','🧶'],['Yawn','🥱']],Z:[['Zebra','🦓'],['Zero','0️⃣'],['Zoo','🦁'],['Zucchini','🥒'],['Zip','🤐']]};
 const KO1=['','하나','둘','셋','넷','다섯','여섯','일곱','여덟','아홉'],KO10=['','열','스물','서른','마흔','쉰','예순','일흔','여든','아흔'];
 const EN1=['','one','two','three','four','five','six','seven','eight','nine'],EN_T=['ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'],EN10=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
 const koNum=n=>n===100?'백':KO10[Math.floor(n/10)]+KO1[n%10];
@@ -734,12 +734,17 @@ CREATURES.forEach(c=>{if(!c.g)c.g=c.b!=null?'곤충':'동물';});
  ['직업','명',[['의사','🧑‍⚕️','아픈 사람을 치료해 줘.'],['소방관','🧑‍🚒','불을 끄고 사람을 구해 줘.'],['경찰관','👮','우리를 안전하게 지켜 줘.'],['요리사','🧑‍🍳','맛있는 음식을 만들어.'],['선생님','🧑‍🏫','유치원에서 재미있게 가르쳐 줘.'],['농부','🧑‍🌾','논밭에서 쌀과 채소를 길러.']]],
  ['몸','개',[['눈','👀','이걸로 세상을 봐.'],['귀','👂','이걸로 소리를 들어.'],['코','👃','이걸로 냄새를 맡아.'],['입','👄','이걸로 말하고 밥을 먹어.'],['손','✋','손가락이 다섯 개. 물건을 잡아.'],['발','🦶','이걸로 걷고 뛰어.']]],
  ['악기','개',[['피아노','🎹','하얀 건반, 까만 건반을 눌러 소리를 내.'],['기타','🎸','줄을 튕겨서 소리를 내.'],['북','🥁','둥둥둥! 채로 두드려.'],['트럼펫','🎺','입으로 불어서 빠밤 소리를 내.'],['바이올린','🎻','활로 줄을 문질러 소리를 내.']]]
-].forEach(([g,u,list])=>list.forEach(([n,e,f,col])=>CREATURES.push({n,e,f,g,u,col})));
-const CATNAME={'과일·채소':'과일이나 채소','자연':'하늘이나 자연에 있는 것','직업':'일하는 사람','몸':'우리 몸','물건':'물건','탈것':'탈것','음식':'음식','악기':'악기','곤충':'곤충','동물':'동물'};const catN=g=>CATNAME[g]||g;
+,
+ ['옷','개',[['티셔츠','👕','머리를 쏙 넣어서 입는 윗옷이야.'],['바지','👖','다리 두 개를 넣어서 입어.'],['원피스','👗','위아래가 하나로 붙은 옷이야.'],['양말','🧦','신발 신기 전에 발에 신어.'],['장갑','🧤','추운 날 손에 껴.'],['목도리','🧣','추운 날 목에 둘둘 감아.'],['운동화','👟','뛰어놀 때 신는 신발이야.'],['털모자','🧢','머리에 쓰는 거야.']]],
+ ['장소','곳',[['학교','🏫','친구들이랑 공부하는 곳이야.'],['병원','🏥','아플 때 가는 곳이야.'],['우리 집','🏠','가족이랑 함께 사는 곳이야.'],['놀이터','🛝','미끄럼틀이랑 그네가 있어.'],['가게','🏪','물건을 사는 곳이야.'],['도서관','📚','조용히 책을 빌려 읽는 곳이야.']]],
+ ['바다 친구','마리',[['돌고래','🐬','바다에서 점프하는 똑똑한 친구야.'],['상어','🦈','뾰족한 지느러미가 있는 바다 친구야.'],['문어','🐙','다리가 여덟 개야.'],['게','🦀','옆으로 걸어 다녀.'],['해파리','🪼','투명하고 둥둥 떠다녀.'],['복어','🐡','화나면 몸을 동그랗게 부풀려.']]]
+].forEach(([g,u,list])=>list.forEach(([n,e,f,col])=>{if(!CREATURES.some(c=>c.n===n))CREATURES.push({n,e,f,g,u,col});}));
+const CATNAME={'옷':'입거나 신는 것','장소':'가는 곳','바다 친구':'바다에 사는 친구','과일·채소':'과일이나 채소','자연':'하늘이나 자연에 있는 것','직업':'일하는 사람','몸':'우리 몸','물건':'물건','탈것':'탈것','음식':'음식','악기':'악기','곤충':'곤충','동물':'동물'};const catN=g=>CATNAME[g]||g;
 const COLNAME={red:'빨간색',yellow:'노란색',green:'초록색',orange:'주황색',purple:'보라색'};
-const CNT_G=['곤충','동물','과일·채소','탈것','음식','물건','자연','악기'];
+const CNT_G=['곤충','동물','과일·채소','탈것','음식','물건','자연','악기','옷','바다 친구'];
 const cUnit=i=>(CREATURES[i]&&CREATURES[i].u)||'마리';
-const cIsLiving=i=>{const g=CREATURES[i]&&CREATURES[i].g;return g==='곤충'||g==='동물'||g==='직업';};
+const cIsLiving=i=>{const g=CREATURES[i]&&CREATURES[i].g;return g==='곤충'||g==='동물'||g==='직업'||g==='바다 친구';};
+const GCONF={'곤충':['동물','바다 친구'],'동물':['곤충','바다 친구'],'바다 친구':['동물','곤충'],'과일·채소':['음식'],'음식':['과일·채소']};const gConf=(a,b)=>a===b||(GCONF[a]||[]).includes(b);
 function cntPick(ex){const p=CREATURES.map((c,i)=>i).filter(i=>CNT_G.includes(CREATURES[i].g)&&!(ex||[]).includes(i));return p[rint(p.length)];}
 
 /* ---------- 생각 퀴즈 (규칙·다른 하나·많고 적음·크기·모양·색깔·숫자 순서) ---------- */
@@ -752,7 +757,7 @@ function makeThink(){const kinds=shuffle(['pattern','odd','more','size',rint(2)?
 function thinkRound(k){const ems=()=>{const out=[];while(out.length<3){const i=cntPick();const e=CREATURES[i].e;if(e&&!out.includes(e))out.push(e);}return out;};
 
   if(k==='pattern'){const [A,B,C]=ems();const t=rint(5);let seq,ans;if(t===0){seq=[A,B,A,B,A];ans=B;}else if(t===1){seq=[A,A,B,A,A];ans=B;}else if(t===2){seq=[A,B,C,A,B];ans=C;}else if(t===3){seq=[A,A,B,B,A];ans=A;}else{seq=[A,B,B,A,B];ans=B;}const opts=[ans].concat([A,B,C].filter(x=>x!==ans)).slice(0,3);const ch=shuffle(opts.map(e=>({e})));return {k,seq:seq.map(e=>({e})),ch,a:ch.findIndex(o=>o.e===ans)};}
-  if(k==='odd'){const gs=shuffle(CNT_G.concat(['직업','몸']).filter(g=>CREATURES.filter(c=>c.g===g).length>=3));const g=gs[0],g2=gs[1];const same=shuffle(CREATURES.map((c,i)=>i).filter(i=>CREATURES[i].g===g)).slice(0,4);const o=shuffle(CREATURES.map((c,i)=>i).filter(i=>CREATURES[i].g===g2))[0];const ids=shuffle(same.concat([o]));const ch=ids.map(i=>({ci:i}));return {k,g,ch,a:ids.indexOf(o)};}
+  if(k==='odd'){const gs=shuffle(CNT_G.concat(['직업','몸']).filter(g=>CREATURES.filter(c=>c.g===g).length>=3));const g=gs[0],g2=gs.slice(1).find(x=>!gConf(g,x));const same=shuffle(CREATURES.map((c,i)=>i).filter(i=>CREATURES[i].g===g)).slice(0,4);const o=shuffle(CREATURES.map((c,i)=>i).filter(i=>CREATURES[i].g===g2))[0];const ids=shuffle(same.concat([o]));const ch=ids.map(i=>({ci:i}));return {k,g,ch,a:ids.indexOf(o)};}
   if(k==='more'){const e=CREATURES[cntPick()].e||'🍎';let a=2+rint(5),b;do{b=1+rint(8);}while(Math.abs(a-b)<2);const less=!rint(3);const ch=[{box:e,n:a},{box:e,n:b}];const tgt=less?Math.min(a,b):Math.max(a,b);return {k,less,ch,a:ch.findIndex(o=>o.n===tgt)};}
   if(k==='size'){const e=CREATURES[cntPick()].e||'🎈';const small=!rint(2);const ch=shuffle([1,2,3,4].map(z=>({e,z})));return {k,small,ch,a:ch.findIndex(o=>o.z===(small?1:4))};}
   if(k==='shape'){const sh=shuffle(SHAPES).slice(0,4);const col=COLORS[rint(COLORS.length)][1];const ch=shuffle(sh.map(([s])=>({s,c:col})));return {k,name:sh[0][1],ch,a:ch.findIndex(o=>o.s===sh[0][0])};}
@@ -779,7 +784,7 @@ const NUMS=[['1','하나','one'],['2','둘','two'],['3','셋','three'],['4','넷
 const COUNTER=['','한','두','세','네','다섯','여섯','일곱','여덟','아홉','열'];
 const SENT=[{t:'The monkey likes bananas.',a:'🐒',b:'🍌'},{t:'The rabbit likes carrots.',a:'🐰',b:'🥕'},{t:'The bear likes honey.',a:'🐻',b:'🍯'},{t:'The bee likes flowers.',a:'🐝',b:'🌸'},{t:'The cat likes fish.',a:'🐱',b:'🐟'},{t:'The dog likes bones.',a:'🐶',b:'🦴'},{t:'The mouse likes cheese.',a:'🐭',b:'🧀'},{t:'The panda likes bamboo.',a:'🐼',b:'🎋'},{t:'The squirrel likes nuts.',a:'🐿️',b:'🌰'},{t:'The pig likes apples.',a:'🐷',b:'🍎'},{t:'The cow likes grass.',a:'🐮',b:'🌿'},{t:'The bird likes worms.',a:'🐦',b:'🪱'},{t:'The boy likes ice cream.',a:'👦',b:'🍦'},{t:'The girl likes balloons.',a:'👧',b:'🎈'},{t:'The baby likes milk.',a:'👶',b:'🥛'},{t:'Mom likes flowers.',a:'👩',b:'🌷'},{t:'Dad likes trains.',a:'👨',b:'🚂'},{t:'The robot likes stars.',a:'🤖',b:'⭐'},{t:'Grandma likes music.',a:'👵',b:'🎵'},{t:'The chef likes pizza.',a:'🧑‍🍳',b:'🍕'},{t:'The astronaut likes the moon.',a:'👩‍🚀',b:'🌙'},{t:'The kid likes cars.',a:'🧒',b:'🚗'},{t:'The frog likes flies.',a:'🐸',b:'🪰'},{t:'The horse likes carrots.',a:'🐴',b:'🥕'},{t:'The penguin likes snow.',a:'🐧',b:'❄️'},{t:'The fish likes water.',a:'🐟',b:'💧'},{t:'The lion likes meat.',a:'🦁',b:'🍖'},{t:'The koala likes leaves.',a:'🐨',b:'🍃'},{t:'The girl likes books.',a:'👧',b:'📚'},{t:'The boy likes soccer.',a:'👦',b:'⚽'},{t:'Grandpa likes fishing.',a:'👴',b:'🎣'},{t:'The baby likes teddy bears.',a:'👶',b:'🧸'},{t:'Mom likes coffee.',a:'👩',b:'☕'},{t:'Dad likes bikes.',a:'👨',b:'🚲'},{t:'The clown likes balloons.',a:'🤡',b:'🎈'},{t:'The farmer likes corn.',a:'🧑‍🌾',b:'🌽'}];
 const THEMES=[{n:'나비',b:2},{n:'무당벌레',b:0},{n:'꿀벌',b:3},{n:'장수풍뎅이',b:1},{n:'잠자리',b:6},{n:'개미',b:4},{n:'메뚜기',b:7},{n:'도깨비 뿌뿌',p:1},
- {n:'해님',e:'☀️'},{n:'튤립 꽃',e:'🌷'},{n:'무지개',e:'🌈'},{n:'자동차',e:'🚗'},{n:'물고기',e:'🐟'},{n:'생일 케이크',e:'🎂'},{n:'우리 집',e:'🏠'},{n:'공룡',e:'🦕'},{n:'눈사람',e:'⛄'},{n:'사과',e:'🍎'},{n:'고양이',e:'🐱'},{n:'강아지',e:'🐶'},{n:'나무',e:'🌳'},{n:'비행기',e:'✈️'},{n:'기차',e:'🚂'},{n:'웃는 얼굴',e:'😊'},{n:'로켓',e:'🚀'},{n:'수박',e:'🍉'},{n:'거북이',e:'🐢'},{n:'별',e:'⭐'}];
+ {n:'해님',e:'☀️'},{n:'튤립 꽃',e:'🌷'},{n:'무지개',e:'🌈'},{n:'자동차',e:'🚗'},{n:'물고기',e:'🐟'},{n:'생일 케이크',e:'🎂'},{n:'우리 집',e:'🏠'},{n:'공룡',e:'🦕'},{n:'눈사람',e:'⛄'},{n:'사과',e:'🍎'},{n:'고양이',e:'🐱'},{n:'강아지',e:'🐶'},{n:'나무',e:'🌳'},{n:'비행기',e:'✈️'},{n:'기차',e:'🚂'},{n:'웃는 얼굴',e:'😊'},{n:'로켓',e:'🚀'},{n:'수박',e:'🍉'},{n:'거북이',e:'🐢'},{n:'별',e:'⭐'},{n:'해바라기',e:'🌻'},{n:'버섯',e:'🍄'},{n:'고래',e:'🐳'},{n:'문어',e:'🐙'},{n:'펭귄',e:'🐧'},{n:'기린',e:'🦒'},{n:'사자',e:'🦁'},{n:'토끼',e:'🐰'},{n:'부엉이',e:'🦉'},{n:'달팽이',e:'🐌'},{n:'코끼리',e:'🐘'},{n:'돌고래',e:'🐬'},{n:'게',e:'🦀'},{n:'병아리',e:'🐥'},{n:'헬리콥터',e:'🚁'},{n:'돛단배',e:'⛵'},{n:'버스',e:'🚌'},{n:'소방차',e:'🚒'},{n:'자전거',e:'🚲'},{n:'트랙터',e:'🚜'},{n:'성',e:'🏰'},{n:'텐트',e:'⛺'},{n:'우주선',e:'🛸'},{n:'행성',e:'🪐'},{n:'달님',e:'🌙'},{n:'구름',e:'☁️'},{n:'우산',e:'☂️'},{n:'풍선',e:'🎈'},{n:'선물 상자',e:'🎁'},{n:'아이스크림',e:'🍦'},{n:'피자',e:'🍕'},{n:'컵케이크',e:'🧁'},{n:'딸기',e:'🍓'},{n:'바나나',e:'🍌'},{n:'당근',e:'🥕'},{n:'크리스마스 트리',e:'🎄'},{n:'눈송이',e:'❄️'},{n:'왕관',e:'👑'},{n:'로봇',e:'🤖'},{n:'축구공',e:'⚽'},{n:'기타',e:'🎸'},{n:'우리 가족',e:'👨‍👩‍👦'},{n:'내 얼굴',e:'🙂'},{n:'산',e:'⛰️'},{n:'화산',e:'🌋'},{n:'연',e:'🪁'},{n:'하트',e:'❤️'},{n:'놀이터',e:'🛝'},{n:'유니콘',e:'🦄'},{n:'꽃게',e:'🦞'},{n:'곰 인형',e:'🧸'},{n:'안경',e:'👓'},{n:'신발',e:'👟'},{n:'티셔츠',e:'👕'},{n:'나비넥타이',e:'🎀'},{n:'캠핑',e:'🏕️'},{n:'등대',e:'🗼'},{n:'회전목마',e:'🎠'}];
 function themeArt(name){const t=THEMES.find(x=>x.n===name);if(!t)return `<div class="ex-e">🖍️</div>`;if(t.b!=null)return `<div class="ex-s">${bugSVG(t.b)}</div>`;if(t.p)return `<div class="ex-s">${PPU_SVG}</div>`;return `<div class="ex-e">${t.e}</div>`;}
 function themeOpts(){return shuffle(THEMES.map(t=>t.n)).slice(0,4);}
 const TYPES={
@@ -867,8 +872,9 @@ function level(stars){return Math.floor(stars/10)+1;}
 function levelTitle(l){return LEVELS[Math.min(l-1,LEVELS.length-1)];}
 function streak(){const s=S();let n=0;const d=now();if(!(s.days[todayKey(d)]&&s.days[todayKey(d)].allDone))d.setDate(d.getDate()-1);for(let i=0;i<400;i++){const k=todayKey(d);if(s.days[k]&&s.days[k].allDone){n++;d.setDate(d.getDate()-1);}else break;}return n;}
 const isTrace=t=>t==='hangul'||t==='vowel'||t==='abc'||t==='abcl'||t==='num'||t==='family';
-function hw(it,dv){const w=HW[it[0]];if(!w)return it;const p=w[(dv||0)%w.length];return [it[0],it[1],p[0],p[1]];}
-function aw(it,dv,low){const w=AW[it[0].toUpperCase()];if(!w)return it;const p=w[(dv||0)%w.length];return [it[0],low?p[0].toLowerCase():p[0],p[1]];}
+function lOff(ch){let x=0;for(const c of String(ch))x=(x*31+c.charCodeAt(0))%997;return x;}
+function hw(it,dv){const w=HW[it[0]];if(!w)return it;const p=w[((dv||0)*3+lOff(it[0]))%w.length];return [it[0],it[1],p[0],p[1]];}
+function aw(it,dv,low){const w=AW[it[0].toUpperCase()];if(!w)return it;const p=w[((dv||0)*5+lOff(it[0])+(low?2:0))%w.length];return [it[0],low?p[0].toLowerCase():p[0],p[1]];}
 function traceSeq(q){return applyFirst(traceSeq0(q),q);}
 function traceSeq0(q){const dv=q.dv||0;if(q.type==='vowel')return HANGUL.slice(14).map(it=>hw(it,dv));if(q.type==='hangul'){const st=q.set||'all';return (st==='consonants'?HANGUL.slice(0,14):st==='vowels'?HANGUL.slice(14):HANGUL).map(it=>hw(it,dv));}if(q.type==='abc')return ABC.map(it=>aw(it,dv));if(q.type==='abcl')return ABCL.map(it=>aw(it,dv,true));if(q.type==='family')return q.items||[];if(q.nums)return q.nums.map(n=>[String(n),koNum(n),enNum(n)]);return [NUMS[(q.idx||0)%NUMS.length]];}
 function familyReady(){const f=S().family||{};return FAMILY_FIELDS.some(([k])=>(f[k]||'').trim());}
@@ -908,7 +914,7 @@ function makeQuest(t,off){const s=S();const dv=dayNum(todayKey());
   const others=(c,n)=>{const g=CREATURES[c].g;const same=shuffle(all.filter(i=>i!==c&&CREATURES[i].g===g));const rest=shuffle(all.filter(i=>i!==c&&CREATURES[i].g!==g));return shuffle([c].concat(same.concat(rest).slice(0,n-1)));};
   kinds.forEach((k,r)=>{const c=pick(k==='count');
    if(k==='count'){const kk=rint(3);const n=kk===0?4+rint(9):3+rint(7);const oth=[];let left=Math.min(15-n,kk*4);const pool=shuffle(all.filter(x=>x!==c&&CNT_G.includes(CREATURES[x].g)));for(let j=0;j<kk&&left>0;j++){const m=Math.min(left,1+rint(4));oth.push({c:pool[j],k:m});left-=m;}const near=shuffle([n-2,n-1,n+1,n+2].filter(x=>x>=1&&x<=13));const ch=[n,near[0],near[1],near[2]];rounds.push({k,c,n,others:oth,ch:shuffle(ch)});}
-   else if(k==='cat'){const gs=[...new Set(CREATURES.map(x=>x.g))];const g=CREATURES[c].g;const CL={'곤충':'동물','동물':'곤충','과일·채소':'음식','음식':'과일·채소'};const oth=shuffle(gs.filter(x=>x!==g&&x!==CL[g])).slice(0,3).map(x=>shuffle(all.filter(i=>CREATURES[i].g===x))[0]);rounds.push({k,c,g,ch:shuffle([c].concat(oth))});}
+   else if(k==='cat'){const gs=[...new Set(CREATURES.map(x=>x.g))];const g=CREATURES[c].g;const oth=shuffle(gs.filter(x=>!gConf(g,x))).slice(0,3).map(x=>shuffle(all.filter(i=>CREATURES[i].g===x))[0]);rounds.push({k,c,g,ch:shuffle([c].concat(oth))});}
    else if(k==='color'){const cc=freshOrder('count',all.filter(i=>CREATURES[i].col&&!used.includes(i)),i=>'c'+i)[0];if(cc==null){rounds.push({k:'name',c,ch:others(c,4)});return;}used.push(cc);const col=CREATURES[cc].col;const oth=shuffle(all.filter(i=>CREATURES[i].col&&CREATURES[i].col!==col)).slice(0,3);rounds.push({k,c:cc,col,ch:shuffle([cc].concat(oth))});}
    else rounds.push({k,c,ch:others(c,k==='find'?5:4)});});
   return injectWeak({type:t,rounds,done:false});}
@@ -1401,6 +1407,13 @@ const SPOT_SCENES=[{n:'숲속',bg:'linear-gradient(#CFF1FF,#E8FAD9 55%,#B9E59A)'
  {n:'생일 파티',bg:'linear-gradient(#FFE8F3,#FFF6DC)',e:['🎂','🎈','🎁','🎉','🧁','🍭','🎊','🥤','🍰','🎀','🪅','🍕']},
  {n:'캠핑',bg:'linear-gradient(#2B3A67,#4F6D7A 55%,#6B8E4E)',e:['⛺','🔥','🌲','🔦','🌙','🦉','⭐','🎒','🍢','🪵','🐿️','🧭']},
  {n:'학교',bg:'linear-gradient(#FFF7E6,#E8F4FF)',e:['📚','✏️','🖍️','📏','🎒','🧮','🔔','🪑','🌍','✂️','🎨','📒']},
+ {n:'동물원',bg:'linear-gradient(#DFF5FF,#F3FBE6 55%,#B5DF8F)',e:['🦁','🐘','🦒','🦓','🐒','🐧','🦛','🐊','🦩','🐼','🐻','🦘']},
+ {n:'놀이공원',bg:'linear-gradient(#E9E3FF,#FFF1F7)',e:['🎡','🎢','🎠','🎪','🎈','🍿','🍭','🎟️','🧸','🍦','🎆','🤡']},
+ {n:'마트',bg:'linear-gradient(#FFFBEF,#EAF7FF)',e:['🛒','🍎','🥛','🍞','🧀','🥕','🍌','🥚','🧃','🍪','🥫','🍫']},
+ {n:'비 오는 날',bg:'linear-gradient(#B8C7D9,#DCE7F2 60%,#A9C99A)',e:['☔','🌧️','🐸','🐌','🪱','🌈','🥾','🧥','☂️','💧','🦆','🍄']},
+ {n:'공룡 마을',bg:'linear-gradient(#FFE7C2,#F2F7D9 55%,#9CC97A)',e:['🦕','🦖','🌋','🌴','🥚','🪨','🌿','🦴','🐊','🦎','🌾','☄️']},
+ {n:'기차역',bg:'linear-gradient(#EEF3FF,#FFF5E6)',e:['🚂','🚉','🎫','🧳','⏰','🚃','🗺️','🎒','🥪','🧃','🚦','🛤️']},
+ {n:'크리스마스',bg:'linear-gradient(#1E3A5F,#2F5D50)',e:['🎄','🎅','🎁','🦌','🔔','⭐','🧦','🍪','🛷','❄️','🕯️','🎀']},
  {n:'바닷가',bg:'linear-gradient(#BDE8FF,#FFF1C9 60%,#F5D48E)',e:['⛱️','🦀','🐚','🌴','🏄','🌊','⛵','🍉','🕶️','🪣','☀️','🐬']}];
 function makeSpot(sc0){const sc=sc0!=null?sc0:rint(SPOT_SCENES.length);const S0=SPOT_SCENES[sc];const cells=shuffle(Array.from({length:12},(_,i)=>i));const em=shuffle(S0.e);
  const pos=c=>({x:12+(c%4)*25+(Math.random()*6-3),y:16+Math.floor(c/4)*32+(Math.random()*6-3)});
@@ -1427,7 +1440,7 @@ function spotHint(){const r=Q.q.rounds[Q.round];const i=r.diffs.findIndex((_,j)=
  const m=document.querySelector('.sp-panel[data-r="1"] .sp-marks');m.insertAdjacentHTML('beforeend',`<span class="sp-hint" style="left:${d.x}%;top:${d.y}%"></span>`);const el=m.lastElementChild;setTimeout(()=>el&&el.remove(),1800);setGuide('반짝이는 곳을 잘 봐! ✨');}
 
 /* 퍼즐 맞추기 */
-const PZ_BG=[['#BFE9FF','#E9FFF0','#8FD16A'],['#FFE3F0','#FFF8E1','#FFB6C9'],['#E5DEFF','#FFF7D6','#B9A6FF'],['#D6F5FF','#FFFBE5','#7FD6C2']];
+const PZ_BG=[['#BFE9FF','#E9FFF0','#8FD16A'],['#FFE3F0','#FFF8E1','#FFB6C9'],['#E5DEFF','#FFF7D6','#B9A6FF'],['#D6F5FF','#FFFBE5','#7FD6C2'],['#FFF1C9','#FFE0B8','#F7B267'],['#DFF7E3','#FFFDE8','#9AD48A'],['#E1ECFF','#F6E9FF','#9DB4FF'],['#FFE2DD','#FFF4E6','#F49B8C']];
 function puzzleSVG(r){const [a,b,g]=PZ_BG[r.bg%PZ_BG.length];let inner;
  if(r.sub==='ppu')inner=PPU_SVG.replace('<svg viewBox="0 0 130 140"','<svg x="70" y="70" width="260" height="280" viewBox="0 0 130 140"');
  else if(r.sub==='hero')inner=HERO_SVG.replace('<svg viewBox="0 0 130 160"','<svg x="80" y="60" width="240" height="295" viewBox="0 0 130 160"');
@@ -1436,7 +1449,7 @@ function puzzleSVG(r){const [a,b,g]=PZ_BG[r.bg%PZ_BG.length];let inner;
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="400" fill="url(#g)"/><circle cx="340" cy="60" r="34" fill="#FFD54F"/><g fill="#fff"><ellipse cx="80" cy="60" rx="40" ry="18"/><ellipse cx="110" cy="50" rx="30" ry="20"/></g><path d="M0 330 Q100 290 200 320 Q300 350 400 310 L400 400 L0 400Z" fill="${g}"/><g fill="#FF7EA8"><circle cx="40" cy="360" r="8"/><circle cx="360" cy="370" r="8"/></g><g fill="#FFD54F"><circle cx="300" cy="372" r="7"/><circle cx="90" cy="380" r="7"/></g>${inner}</svg>`;}
 function puzzleURL(r){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(puzzleSVG(r));}
 /* ---------- 퍼즐 (조각을 끌어다 맞추는 직소 퍼즐) ---------- */
-const PZ_SUBS=['ppu','hero',0,2,4,6,8,10,'e:🚀','e:🚂','e:🍉','e:🦕','e:🏰','e:🎂','e:🚒','e:🌈','e:🐳','e:🎠','e:🍦','e:⛵'];
+const PZ_SUBS=['ppu','hero',0,2,4,6,8,10].concat('🚀 🚂 🍉 🦕 🏰 🎂 🚒 🌈 🐳 🎠 🍦 ⛵ 🦁 🐼 🦒 🐘 🐧 🦄 🐙 🦖 🚁 🚜 🛸 🪐 🏝️ 🎪 🍓 🍔 🍩 🧁 🎸 🎹 🤖 🧸 🌻 🍄 🦋 🐬 🦜 🐢 🍕 ⛄ 🎄 🦊 🐨 🦀 🚲 ⛺ 🎡 🐸'.split(' ').map(e=>'e:'+e));
 function jigEdges(cols,rows){const H=[],V=[];for(let r=0;r<rows-1;r++){H.push([]);for(let c=0;c<cols;c++)H[r].push(rint(2)?1:-1);}for(let r=0;r<rows;r++){V.push([]);for(let c=0;c<cols-1;c++)V[r].push(rint(2)?1:-1);}return {H,V};}
 function makePuzzle(cols,rows,sub0){const e=jigEdges(cols,rows);return {cols,rows,H:e.H,V:e.V,sub:sub0!=null?sub0:PZ_SUBS[rint(PZ_SUBS.length)],bg:rint(PZ_BG.length)};}
 function jigFix(r){if(!r.cols){const n=r.n||2;r.cols=n>2?3:2;r.rows=2;}if(!r.H){const e=jigEdges(r.cols,r.rows);r.H=e.H;r.V=e.V;}return r;}
@@ -1781,7 +1794,7 @@ function renderTree(){const s=S();const n=treeDays();const st=treeStage(n);const
  <div class="tree-steps">${TREE_ST.map((t,i)=>`<div class="ts ${i<=st?'on':''}"><span>${t[2]}</span><small>${t[1]}</small></div>`).join('')}</div></div></div></div>`;}
 
 /* ---------- 오늘의 탐험 이야기 ---------- */
-const PLACES=[['🚀','우주 정거장'],['🌊','바닷속 마을'],['🎡','놀이공원'],['🌲','숲속'],['🏙️','반짝 도시'],['🦕','공룡 마을'],['🏝️','보물섬'],['🚂','기차 여행'],['🏰','구름 성'],['🌼','꽃밭'],['🍰','과자 나라'],['❄️','눈꽃 마을']];
+const PLACES=[['🦁','동물원'],['🎪','서커스 마을'],['🏔️','눈 덮인 산'],['🌋','화산섬'],['🍄','버섯 숲'],['🌌','은하수'],['🏖️','모래사장'],['🚁','하늘 구름길'],['🚀','우주 정거장'],['🌊','바닷속 마을'],['🎡','놀이공원'],['🌲','숲속'],['🏙️','반짝 도시'],['🦕','공룡 마을'],['🏝️','보물섬'],['🚂','기차 여행'],['🏰','구름 성'],['🌼','꽃밭'],['🍰','과자 나라'],['❄️','눈꽃 마을']];
 function maybeIntro(){if(App.screen!=='home'||$('#overlay').classList.contains('on')||PENDING_GRANTS.length)return;const s=S();const k=todayKey();const day=s.days[k];if(!day||day.intro||day.quests.some(q=>q.done))return;
  day.intro=1;Store.save();const dn=dayNum(k);const pl=PLACES[dn%PLACES.length];const fr=(dn*7)%CREATURES.length;const fn=cName(fr);const name=callName(s.setup.childName);
  openOverlay(`<div class="ov-bg"><div class="modal intro"><div class="in-scene">${pl[0]}</div><div class="in-bug float">${cArt(fr)}</div>
@@ -1915,7 +1928,7 @@ const NAV_SAY={rewards:'보물 창고!',learnhub:'학습 놀이터! 하고 싶�
 function hbSay(){const b=document.querySelector('.hb-msg .bubble');if(b)speak(b.textContent.replace(/[🎉💌📚🎁]/g,''));}
 function homeNudge(){const t=setTimeout(()=>{if(App.screen!=='home'||$('#overlay').classList.contains('on'))return;const c=document.querySelector('.qcard.next');if(!c)return;c.classList.remove('nudge');void c.offsetWidth;c.classList.add('nudge');speak('반짝이는 카드를 눌러 봐!');},20000);cleanups.push(()=>clearTimeout(t));}
 /* ---------- 자동 업데이트: 앱을 껐다 켜거나 다시 열면 새 버전으로 (로그인 유지) ---------- */
-const APP_VER='2026-12-13a';let UPD_PENDING=null;
+const APP_VER='2026-12-13b';let UPD_PENDING=null;
 function applyUpdate(v){try{if(sessionStorage.getItem('bq_tried')===v)return;sessionStorage.setItem('bq_tried',v);if(App.loggedIn)sessionStorage.setItem('bq_keep','1');}catch(e){}Store.flush&&Store.flush();location.replace(location.pathname+'?v='+encodeURIComponent(v));}
 async function checkUpdate(force){try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return false;const j=await r.json();if(j&&j.v&&j.v!==APP_VER){if(!force&&(App.screen==='quest'||$('#overlay').classList.contains('on'))){UPD_PENDING=j.v;return false;}let tried=null;try{tried=sessionStorage.getItem('bq_tried');}catch(e){}if(tried===j.v)return false;applyUpdate(j.v);return true;}}catch(e){}return false;}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdate();});
